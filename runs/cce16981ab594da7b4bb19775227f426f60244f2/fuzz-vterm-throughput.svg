@@ -12,19 +12,19 @@
 <line x1="72" y1="44" x2="72" y2="268" stroke="#444" stroke-width="1"/>
 <line x1="72" y1="268" x2="696" y2="268" stroke="#444" stroke-width="1"/>
 <line x1="72.0" y1="268" x2="72.0" y2="272" stroke="#444" stroke-width="1"/>
-<text x="72.0" y="286" text-anchor="middle" fill="#222">2026-11-07</text>
+<text x="72.0" y="286" text-anchor="middle" fill="#222">2026-11-08</text>
 <line x1="179.6" y1="268" x2="179.6" y2="272" stroke="#444" stroke-width="1"/>
-<text x="179.6" y="286" text-anchor="middle" fill="#222">2026-11-12</text>
+<text x="179.6" y="286" text-anchor="middle" fill="#222">2026-11-13</text>
 <line x1="287.2" y1="268" x2="287.2" y2="272" stroke="#444" stroke-width="1"/>
-<text x="287.2" y="286" text-anchor="middle" fill="#222">2026-11-17</text>
+<text x="287.2" y="286" text-anchor="middle" fill="#222">2026-11-18</text>
 <line x1="394.8" y1="268" x2="394.8" y2="272" stroke="#444" stroke-width="1"/>
-<text x="394.8" y="286" text-anchor="middle" fill="#222">2026-11-22</text>
+<text x="394.8" y="286" text-anchor="middle" fill="#222">2026-11-23</text>
 <line x1="502.3" y1="268" x2="502.3" y2="272" stroke="#444" stroke-width="1"/>
-<text x="502.3" y="286" text-anchor="middle" fill="#222">2026-11-27</text>
+<text x="502.3" y="286" text-anchor="middle" fill="#222">2026-11-28</text>
 <line x1="609.9" y1="268" x2="609.9" y2="272" stroke="#444" stroke-width="1"/>
-<text x="609.9" y="286" text-anchor="middle" fill="#222">2026-12-03</text>
+<text x="609.9" y="286" text-anchor="middle" fill="#222">2026-12-04</text>
 <line x1="696.0" y1="268" x2="696.0" y2="272" stroke="#444" stroke-width="1"/>
-<text x="696.0" y="286" text-anchor="middle" fill="#222">2026-12-07</text>
-<polyline fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,248.2 93.5,248.1 115.0,177.4 136.6,248.6 158.1,249.3 179.6,248.3 201.1,180.0 222.6,159.5 244.1,62.7 265.7,213.2 287.2,146.1 308.7,151.0 330.2,132.3 351.7,163.5 373.2,207.1 394.8,164.2 416.3,162.2 437.8,136.2 459.3,126.6 480.8,196.3 502.3,204.4 523.9,157.8 545.4,194.7 566.9,196.8 588.4,126.3 609.9,159.7 631.4,130.7 653.0,204.2 674.5,203.1 696.0,204.9"/>
-<circle cx="696.0" cy="204.9" r="3" fill="#1f77b4"/>
+<text x="696.0" y="286" text-anchor="middle" fill="#222">2026-12-08</text>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,248.1 93.5,177.4 115.0,248.6 136.6,249.3 158.1,248.3 179.6,180.0 201.1,159.5 222.6,62.7 244.1,213.2 265.7,146.1 287.2,151.0 308.7,132.3 330.2,163.5 351.7,207.1 373.2,164.2 394.8,162.2 416.3,136.2 437.8,126.6 459.3,196.3 480.8,204.4 502.3,157.8 523.9,194.7 545.4,196.8 566.9,126.3 588.4,159.7 609.9,130.7 631.4,204.2 653.0,203.1 674.5,204.9 696.0,125.9"/>
+<circle cx="696.0" cy="125.9" r="3" fill="#1f77b4"/>
 </svg>
