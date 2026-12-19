@@ -3,28 +3,28 @@
 <rect width="720" height="320" fill="#ffffff"/>
 <text x="360" y="24" text-anchor="middle" font-size="14" font-weight="600" fill="#222">toml-theme — fuzz throughput</text>
 <line x1="72" y1="44.0" x2="696" y2="44.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="64" y="44.0" text-anchor="end" dominant-baseline="middle" fill="#222">48.3k</text>
+<text x="64" y="44.0" text-anchor="end" dominant-baseline="middle" fill="#222">48.4k</text>
 <line x1="72" y1="156.0" x2="696" y2="156.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="64" y="156.0" text-anchor="end" dominant-baseline="middle" fill="#222">33.4k</text>
+<text x="64" y="156.0" text-anchor="end" dominant-baseline="middle" fill="#222">33.1k</text>
 <line x1="72" y1="268.0" x2="696" y2="268.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="64" y="268.0" text-anchor="end" dominant-baseline="middle" fill="#222">18.5k</text>
+<text x="64" y="268.0" text-anchor="end" dominant-baseline="middle" fill="#222">17.8k</text>
 <text x="16" y="156" text-anchor="middle" fill="#222" transform="rotate(-90 16 156)">exec/s</text>
 <line x1="72" y1="44" x2="72" y2="268" stroke="#444" stroke-width="1"/>
 <line x1="72" y1="268" x2="696" y2="268" stroke="#444" stroke-width="1"/>
 <line x1="72.0" y1="268" x2="72.0" y2="272" stroke="#444" stroke-width="1"/>
-<text x="72.0" y="286" text-anchor="middle" fill="#222">2026-11-18</text>
+<text x="72.0" y="286" text-anchor="middle" fill="#222">2026-11-19</text>
 <line x1="179.6" y1="268" x2="179.6" y2="272" stroke="#444" stroke-width="1"/>
-<text x="179.6" y="286" text-anchor="middle" fill="#222">2026-11-23</text>
+<text x="179.6" y="286" text-anchor="middle" fill="#222">2026-11-24</text>
 <line x1="287.2" y1="268" x2="287.2" y2="272" stroke="#444" stroke-width="1"/>
-<text x="287.2" y="286" text-anchor="middle" fill="#222">2026-11-28</text>
+<text x="287.2" y="286" text-anchor="middle" fill="#222">2026-11-29</text>
 <line x1="394.8" y1="268" x2="394.8" y2="272" stroke="#444" stroke-width="1"/>
-<text x="394.8" y="286" text-anchor="middle" fill="#222">2026-12-04</text>
+<text x="394.8" y="286" text-anchor="middle" fill="#222">2026-12-05</text>
 <line x1="502.3" y1="268" x2="502.3" y2="272" stroke="#444" stroke-width="1"/>
-<text x="502.3" y="286" text-anchor="middle" fill="#222">2026-12-09</text>
+<text x="502.3" y="286" text-anchor="middle" fill="#222">2026-12-10</text>
 <line x1="609.9" y1="268" x2="609.9" y2="272" stroke="#444" stroke-width="1"/>
-<text x="609.9" y="286" text-anchor="middle" fill="#222">2026-12-14</text>
+<text x="609.9" y="286" text-anchor="middle" fill="#222">2026-12-15</text>
 <line x1="696.0" y1="268" x2="696.0" y2="272" stroke="#444" stroke-width="1"/>
-<text x="696.0" y="286" text-anchor="middle" fill="#222">2026-12-18</text>
-<polyline fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,116.1 93.5,220.3 115.0,246.6 136.6,237.2 158.1,80.3 179.6,199.7 201.1,62.7 222.6,219.8 244.1,223.3 265.7,196.1 287.2,98.9 308.7,104.0 330.2,131.9 351.7,196.1 373.2,238.2 394.8,172.3 416.3,185.0 437.8,69.3 459.3,217.3 480.8,215.2 502.3,215.3 523.9,249.3 545.4,180.6 566.9,176.5 588.4,154.6 609.9,128.5 631.4,242.1 653.0,176.5 674.5,171.4 696.0,113.8"/>
-<circle cx="696.0" cy="113.8" r="3" fill="#1f77b4"/>
+<text x="696.0" y="286" text-anchor="middle" fill="#222">2026-12-19</text>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,216.4 93.5,242.0 115.0,232.8 136.6,79.9 158.1,196.3 179.6,62.7 201.1,215.8 222.6,219.3 244.1,192.8 265.7,98.0 287.2,102.9 308.7,130.2 330.2,192.8 351.7,233.9 373.2,169.6 394.8,182.0 416.3,69.1 437.8,213.5 459.3,211.4 480.8,211.5 502.3,244.7 523.9,177.7 545.4,173.6 566.9,152.3 588.4,126.8 609.9,237.7 631.4,173.6 653.0,168.7 674.5,112.6 696.0,249.3"/>
+<circle cx="696.0" cy="249.3" r="3" fill="#1f77b4"/>
 </svg>
