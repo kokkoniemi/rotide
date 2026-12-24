@@ -3,32 +3,32 @@
 <rect width="720" height="320" fill="#ffffff"/>
 <text x="360" y="24" text-anchor="middle" font-size="14" font-weight="600" fill="#222">Test runtime (jobs=4, median)</text>
 <line x1="72" y1="44.0" x2="696" y2="44.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="64" y="44.0" text-anchor="end" dominant-baseline="middle" fill="#222">2.6k</text>
+<text x="64" y="44.0" text-anchor="end" dominant-baseline="middle" fill="#222">2.7k</text>
 <line x1="72" y1="156.0" x2="696" y2="156.0" stroke="#e6e6e6" stroke-width="1"/>
 <text x="64" y="156.0" text-anchor="end" dominant-baseline="middle" fill="#222">1.4k</text>
 <line x1="72" y1="268.0" x2="696" y2="268.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="64" y="268.0" text-anchor="end" dominant-baseline="middle" fill="#222">169</text>
+<text x="64" y="268.0" text-anchor="end" dominant-baseline="middle" fill="#222">168</text>
 <text x="16" y="156" text-anchor="middle" fill="#222" transform="rotate(-90 16 156)">seconds</text>
 <line x1="72" y1="44" x2="72" y2="268" stroke="#444" stroke-width="1"/>
 <line x1="72" y1="268" x2="696" y2="268" stroke="#444" stroke-width="1"/>
 <line x1="72.0" y1="268" x2="72.0" y2="272" stroke="#444" stroke-width="1"/>
-<text x="72.0" y="286" text-anchor="middle" fill="#222">2026-11-23</text>
+<text x="72.0" y="286" text-anchor="middle" fill="#222">2026-11-24</text>
 <line x1="179.6" y1="268" x2="179.6" y2="272" stroke="#444" stroke-width="1"/>
-<text x="179.6" y="286" text-anchor="middle" fill="#222">2026-11-28</text>
+<text x="179.6" y="286" text-anchor="middle" fill="#222">2026-11-29</text>
 <line x1="287.2" y1="268" x2="287.2" y2="272" stroke="#444" stroke-width="1"/>
-<text x="287.2" y="286" text-anchor="middle" fill="#222">2026-12-04</text>
+<text x="287.2" y="286" text-anchor="middle" fill="#222">2026-12-05</text>
 <line x1="394.8" y1="268" x2="394.8" y2="272" stroke="#444" stroke-width="1"/>
-<text x="394.8" y="286" text-anchor="middle" fill="#222">2026-12-09</text>
+<text x="394.8" y="286" text-anchor="middle" fill="#222">2026-12-10</text>
 <line x1="502.3" y1="268" x2="502.3" y2="272" stroke="#444" stroke-width="1"/>
-<text x="502.3" y="286" text-anchor="middle" fill="#222">2026-12-14</text>
+<text x="502.3" y="286" text-anchor="middle" fill="#222">2026-12-15</text>
 <line x1="609.9" y1="268" x2="609.9" y2="272" stroke="#444" stroke-width="1"/>
-<text x="609.9" y="286" text-anchor="middle" fill="#222">2026-12-19</text>
+<text x="609.9" y="286" text-anchor="middle" fill="#222">2026-12-20</text>
 <line x1="696.0" y1="268" x2="696.0" y2="272" stroke="#444" stroke-width="1"/>
-<text x="696.0" y="286" text-anchor="middle" fill="#222">2026-12-23</text>
-<polyline fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,63.1 93.5,62.7 115.0,63.1 136.6,63.1 158.1,68.8 179.6,69.9 201.1,120.1 222.6,120.1 244.1,121.6 265.7,121.6 287.2,120.1 308.7,115.6 330.2,115.6 351.7,115.6 373.2,79.6 394.8,116.8 416.3,117.8 437.8,150.5 459.3,150.5 480.8,162.3 502.3,164.2 523.9,164.2 545.4,152.8 566.9,152.8 588.4,136.7 609.9,136.7 631.4,135.4 653.0,135.4 674.5,144.2 696.0,153.0"/>
-<circle cx="696.0" cy="153.0" r="3" fill="#1f77b4"/>
-<polyline fill="none" stroke="#ff7f0e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,220.9 93.5,220.3 115.0,220.9 136.6,220.9 158.1,221.2 179.6,222.1 201.1,235.8 222.6,235.8 244.1,236.4 265.7,236.4 287.2,235.8 308.7,234.5 330.2,234.5 351.7,234.5 373.2,224.7 394.8,236.3 416.3,236.7 437.8,244.5 459.3,244.5 480.8,248.4 502.3,249.3 523.9,248.4 545.4,246.5 566.9,246.5 588.4,242.6 609.9,242.6 631.4,242.2 653.0,242.2 674.5,243.5 696.0,244.9"/>
-<circle cx="696.0" cy="244.9" r="3" fill="#ff7f0e"/>
+<text x="696.0" y="286" text-anchor="middle" fill="#222">2026-12-24</text>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,63.6 93.5,64.1 115.0,64.5 136.6,70.1 158.1,71.3 179.6,121.1 201.1,121.1 222.6,122.6 244.1,122.6 265.7,121.1 287.2,116.6 308.7,116.6 330.2,116.6 351.7,80.9 373.2,117.8 394.8,118.8 416.3,151.3 437.8,151.3 459.3,163.0 480.8,164.8 502.3,164.8 523.9,153.5 545.4,153.5 566.9,137.6 588.4,137.6 609.9,136.3 631.4,136.3 653.0,136.3 674.5,108.2 696.0,62.7"/>
+<circle cx="696.0" cy="62.7" r="3" fill="#1f77b4"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,219.8 93.5,220.5 115.0,221.1 136.6,221.4 158.1,222.3 179.6,235.9 201.1,235.9 222.6,236.4 244.1,236.4 265.7,235.9 287.2,234.6 308.7,234.6 330.2,234.6 351.7,224.9 373.2,236.4 394.8,236.8 416.3,244.6 437.8,244.6 459.3,248.4 480.8,249.3 502.3,248.4 523.9,246.5 545.4,246.5 566.9,242.7 588.4,242.7 609.9,242.2 631.4,242.2 653.0,242.2 674.5,232.0 696.0,219.1"/>
+<circle cx="696.0" cy="219.1" r="3" fill="#ff7f0e"/>
 <line x1="586" y1="50" x2="604" y2="50" stroke="#1f77b4" stroke-width="2"/>
 <text x="610" y="50" dominant-baseline="middle" fill="#222">exec total</text>
 <line x1="586" y1="66" x2="604" y2="66" stroke="#ff7f0e" stroke-width="2"/>
